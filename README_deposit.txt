@@ -1,7 +1,5 @@
 Analysis code for deposit
 =========================
-Manuscript: Decomposing academic bullying: supervisory role structures contextual
-sabotage but not interpersonal hostility (PONE-D-26-35975, revision 1)
 
 Contents
   analysis_pipeline.py  end-to-end driver; writes one CSV per reported table
