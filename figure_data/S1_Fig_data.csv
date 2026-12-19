@@ -1,0 +1,17 @@
+Stage,n
+Survey records in the deposited export,2041
+Reported experiencing or witnessing academic bullying,2041
+Supplied a perpetrator academic position,1975
+Perpetrator position within the four analysed supervisory roles,1975
+"Completed at least one of the 25 behaviour items (all records, whether or not a position was recorded)",1394
+ANALYTIC SET: supervisory role and >=1 behaviour item,1393
+  of which complete on all 15 Tepper items,1257
+  of which complete on all 10 contextual items,1262
+  of which complete on all 25 items,1191
+Excluded: no perpetrator position recorded,66
+Excluded: position outside the four analysed roles,0
+Excluded: blank on all 25 behaviour items,647
+"Tepper items: per-item analytic N, min",1334
+"Tepper items: per-item analytic N, max",1359
+"Contextual items: per-item analytic N, min",1313
+"Contextual items: per-item analytic N, max",1347

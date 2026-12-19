@@ -1,0 +1,11 @@
+Behaviour,Item,TN,FP,FN,TP
+Unfair recommendation,Gave me a bad/unfair recommendation,371,313,317,335
+Visa threat,Cancelled or threatened to cancel my visa,780,411,68,67
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,480,403,172,276
+Funding threat,Took away my funding or threatened to take away my funding,360,401,208,362
+Encouraged mistreatment,Encouraged others to mistreat me,380,241,333,393
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,421,414,232,265
+Authorship violation,Violated authorship contribution guidelines,387,399,225,321
+Forced rights waiver,Forced me to sign away my rights,622,472,122,97
+IP violation,Violated my intellectual property rights,531,393,187,220
+Position threat,Cancelled or threatened to cancel my current appointment/position,278,352,280,427

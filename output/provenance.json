@@ -1,0 +1,15 @@
+{
+ "seed": 20261004,
+ "n_records": 2041,
+ "n_analytic": 1393,
+ "n_candidate_profiles": 2279,
+ "n_retained_profiles": 88,
+ "n_subgroup_estimates": 2155,
+ "python": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]",
+ "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "pandas": "3.0.5",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "sklearn": "1.9.1",
+ "statsmodels": "0.15.0"
+}

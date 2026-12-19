@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Decomposing academic bullying: supervisory role structures contextual sabotage but not interpersonal hostility - code and data"
+type: software
+license: MIT
+authors:
+  - family-names: Moss
+    given-names: Sherry E.
+  - family-names: Modares
+    given-names: Hamidreza
+  - family-names: Sareh
+    given-names: Pooya
+  - family-names: Assa
+    given-names: Hirbod
+  - family-names: Mahmoudi
+    given-names: Morteza
+repository-code: "https://github.com/Morimahmoudi/AcademicBullying"
