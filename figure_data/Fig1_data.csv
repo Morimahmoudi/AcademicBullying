@@ -1,0 +1,26 @@
+Behaviour,Item,Scale,N_analysed,n_endorsed,pct,lo,hi
+Ridicule,Ridicules me,Tepper (ordinal 1-5),1359,963,70.86092715231787,68.3889131431629,73.21533923191829
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper (ordinal 1-5),1334,921,69.04047976011995,66.50781173468502,71.46380266331708
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper (ordinal 1-5),1339,775,57.8790141896938,55.21551753283856,60.49743194559829
+Told incompetent,Tells me I'm incompetent,Tepper (ordinal 1-5),1338,793,59.26756352765321,56.61198519591323,61.87007901292111
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper (ordinal 1-5),1348,968,71.81008902077151,69.34889422189485,74.14733058785123
+Negative comments to others,Makes negative comments about me to others,Tepper (ordinal 1-5),1352,1079,79.8076923076923,77.58479493953863,81.86168346370006
+Public put-down,Puts me down in front of others,Tepper (ordinal 1-5),1352,968,71.59763313609467,69.13533541477669,73.93754719997688
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper (ordinal 1-5),1340,888,66.26865671641791,63.69391075994197,68.75039263151741
+Silent treatment,Gives me the silent treatment,Tepper (ordinal 1-5),1346,823,61.144130757800895,58.5119888537526,63.71284340633363
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper (ordinal 1-5),1334,599,44.90254872563718,42.25183965300173,47.58253129556464
+Credit withheld (work),Doesn't give me credit for my work,Tepper (ordinal 1-5),1351,943,69.80014803849001,67.29861317840317,72.18940193339336
+Privacy invasion,Invades my privacy,Tepper (ordinal 1-5),1340,667,49.776119402985074,47.10350838937373,52.450010371294255
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper (ordinal 1-5),1353,1045,77.23577235772358,74.92622988794771,79.39109622328176
+Broken promises,Breaks promises he/she makes,Tepper (ordinal 1-5),1347,963,71.49220489977728,69.0228618922887,73.83931088300324
+Deception,Lies to me,Tepper (ordinal 1-5),1356,951,70.13274336283186,67.64265353684824,72.5090859514824
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual (binary),1336,652,48.80239520958084,46.1293295690061,51.48232815442591
+Visa threat,Cancelled or threatened to cancel my visa,Contextual (binary),1326,135,10.180995475113122,8.666676860718272,11.925361160380668
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual (binary),1331,448,33.65890308039069,31.17051387950455,36.24134637359892
+Funding threat,Took away my funding or threatened to take away my funding,Contextual (binary),1331,570,42.82494365138994,40.19099843911421,45.50018617776571
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual (binary),1347,726,53.89755011135857,51.228214192412,56.544718694298965
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual (binary),1332,497,37.31231231231232,34.75503199398445,39.9425642089068
+Authorship violation,Violated authorship contribution guidelines,Contextual (binary),1332,546,40.99099099099099,38.379382968048034,43.65441315234811
+Forced rights waiver,Forced me to sign away my rights,Contextual (binary),1313,219,16.67936024371668,14.760737458801668,18.79238739621224
+IP violation,Violated my intellectual property rights,Contextual (binary),1331,407,30.57851239669421,28.16211442119753,33.10669420145649
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual (binary),1337,707,52.87958115183245,50.19949388809032,55.54316863874737

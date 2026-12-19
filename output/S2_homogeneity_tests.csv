@@ -1,0 +1,126 @@
+Behaviour,Item,Scale,Stratifier,chi2,dof,pval,spread_pp,N,q_BH
+Ridicule,Ridicules me,Tepper,Perpetrator role,2.345492720091336,3,0.5038617728533543,6.216020297209135,1359,0.6845948000724923
+Ridicule,Ridicules me,Tepper,Perpetrator gender,0.9165081433922744,2,0.6323867842117046,7.933471933471936,1358,0.7785578107965021
+Ridicule,Ridicules me,Tepper,Perpetrator ethnicity,15.095917247262348,5,0.009960265037074487,14.800423878488168,1357,0.04611233813460411
+Ridicule,Ridicules me,Tepper,Perpetrator age band,7.679414871564456,4,0.10405318003607412,11.136150234741782,1357,0.2501278366251782
+Ridicule,Ridicules me,Tepper,Country stratum,2.6741103841979803,2,0.2626178902381745,7.618324474816507,1094,0.4559338372190529
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper,Perpetrator role,4.348327557397971,3,0.22622471348818998,7.11883082990199,1334,0.41585425273564336
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper,Perpetrator gender,7.661597531291234,2,0.02169228165851593,8.522104493971504,1334,0.08216773355498459
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper,Perpetrator ethnicity,12.626732837591167,5,0.027139417852444652,20.635383270183617,1333,0.09692649233015947
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper,Perpetrator age band,1.4691389987798855,4,0.8320936836720523,5.70987654320988,1333,0.8901645548009813
+Reminders of past failures,Reminds me of my past failures or mistakes,Tepper,Country stratum,2.3818847780025636,2,0.30393470434006664,4.616474186848807,1079,0.4870748466988247
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper,Perpetrator role,1.6505186298001409,3,0.6479900690979041,6.550802139037437,1339,0.7863957149246409
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper,Perpetrator gender,0.11923766750358153,2,0.9421235708603103,2.6470588235294135,1339,0.9497213415930548
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper,Perpetrator ethnicity,5.171736042657614,5,0.3952830352387484,18.24324324324324,1338,0.5745392954051576
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper,Perpetrator age band,2.0578016666878765,4,0.7251283187999937,8.403361344537819,1339,0.8152661066563729
+Thoughts/feelings called stupid,Tells me my thoughts or feelings are stupid,Tepper,Country stratum,2.60983831006929,2,0.27119445886600413,5.15067175205306,1086,0.46026012406437256
+Told incompetent,Tells me I'm incompetent,Tepper,Perpetrator role,5.176077333562985,3,0.15934870634169213,10.797663303239503,1338,0.33197647154519194
+Told incompetent,Tells me I'm incompetent,Tepper,Perpetrator gender,2.0587893952965715,2,0.3572231231372136,14.544025157232705,1338,0.5379866312307434
+Told incompetent,Tells me I'm incompetent,Tepper,Perpetrator ethnicity,15.464425978154482,5,0.008551745916727266,16.666666666666675,1337,0.041114163061188785
+Told incompetent,Tells me I'm incompetent,Tepper,Perpetrator age band,5.88777881542369,4,0.20768723433913605,7.969619169875908,1338,0.3874761834685374
+Told incompetent,Tells me I'm incompetent,Tepper,Country stratum,0.33575937081865176,2,0.8454555492040012,2.8476754694246376,1083,0.8956096919533911
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper,Perpetrator role,14.56378624746725,3,0.002230045924632346,12.992610837438423,1348,0.01486667161961809
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper,Perpetrator gender,18.63087574769323,2,9.002367435406968e-05,11.103754122864451,1348,0.0014066199117823389
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper,Perpetrator ethnicity,5.827390287176261,5,0.32337860870347535,10.197368421052634,1347,0.5116750137713217
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper,Perpetrator age band,3.0786185319822574,4,0.5447560689249415,6.456996148908855,1348,0.709317798079351
+Displaced anger,Expresses anger at me when he/she is mad for another reason,Tepper,Country stratum,3.259428708004094,2,0.1959855486197037,6.964228166290686,1091,0.3711847511736812
+Negative comments to others,Makes negative comments about me to others,Tepper,Perpetrator role,13.290885256042895,3,0.004047971818055046,9.68181818181818,1352,0.02199984683725568
+Negative comments to others,Makes negative comments about me to others,Tepper,Perpetrator gender,3.261552276170222,2,0.19577756472020555,12.347464521377571,1352,0.3711847511736812
+Negative comments to others,Makes negative comments about me to others,Tepper,Perpetrator ethnicity,7.411181651239373,5,0.19181162634523816,14.787234042553187,1351,0.3711847511736812
+Negative comments to others,Makes negative comments about me to others,Tepper,Perpetrator age band,2.553691735342606,4,0.6350479482744773,7.9551081036474685,1351,0.7785578107965021
+Negative comments to others,Makes negative comments about me to others,Tepper,Country stratum,1.0170283088249112,2,0.6013884857149994,2.580609685428714,1095,0.7593288961047971
+Public put-down,Puts me down in front of others,Tepper,Perpetrator role,2.4887276087406764,3,0.4773317018531732,8.294054411643103,1352,0.6556754146334797
+Public put-down,Puts me down in front of others,Tepper,Perpetrator gender,1.6860156717538977,2,0.4304139599308655,11.875000000000002,1352,0.5977971665706465
+Public put-down,Puts me down in front of others,Tepper,Perpetrator ethnicity,3.0576845630682445,5,0.6910928251032269,8.760155422112327,1351,0.7970862092326922
+Public put-down,Puts me down in front of others,Tepper,Perpetrator age band,1.989265244091277,4,0.737733420839098,5.899189060263954,1352,0.816076792963604
+Public put-down,Puts me down in front of others,Tepper,Country stratum,0.7707168722453147,2,0.6802067818226072,3.9294332485488748,1091,0.7970862092326922
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper,Perpetrator role,1.9394980454224744,3,0.5850585776177819,8.344155844155843,1340,0.7462481857369667
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper,Perpetrator gender,10.007659116663907,2,0.006712192982743444,26.292887029288696,1340,0.03495933845178877
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper,Perpetrator ethnicity,2.99266269757213,5,0.7011171018930087,13.942307692307699,1339,0.7970862092326922
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper,Perpetrator age band,10.5837761131753,4,0.031662354375524435,14.425942156003513,1340,0.10657337709016416
+Blame-shifting,Blames me to save him/herself embarrassment,Tepper,Country stratum,0.36497748563259336,2,0.8331940232937185,2.3839337314582876,1086,0.8901645548009813
+Silent treatment,Gives me the silent treatment,Tepper,Perpetrator role,8.86236765670959,3,0.031177872131427135,14.393939393939393,1346,0.10657337709016416
+Silent treatment,Gives me the silent treatment,Tepper,Perpetrator gender,3.4462409325868766,2,0.1785082489378137,5.163350163350167,1346,0.3657955920856838
+Silent treatment,Gives me the silent treatment,Tepper,Perpetrator ethnicity,5.687866856547399,5,0.3377849110710761,13.30128205128206,1345,0.5212730109121545
+Silent treatment,Gives me the silent treatment,Tepper,Perpetrator age band,1.6254461163216003,4,0.8042115750177481,5.702705788332008,1346,0.8741430163236393
+Silent treatment,Gives me the silent treatment,Tepper,Country stratum,1.2528948638531636,2,0.5344872344700411,3.3989145183175085,1092,0.704328933288506
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper,Perpetrator role,7.336363898364617,3,0.061915440914217,11.322751322751317,1334,0.1579475533525944
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper,Perpetrator gender,0.3148977154621487,2,0.8543205043802311,4.131652661064422,1334,0.8973954877943604
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper,Perpetrator ethnicity,1.6302977825085705,5,0.8975613787741957,10.810810810810805,1333,0.9121558727380038
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper,Perpetrator age band,7.405367823912397,4,0.11595529835812242,11.38338966682762,1334,0.2734794772597227
+Isolation from coworkers,Does not allow me to interact with my coworkers,Tepper,Country stratum,15.498964964113444,2,0.0004309655152610926,12.158942700634723,1080,0.0041438991852028135
+Credit withheld (work),Doesn't give me credit for my work,Tepper,Perpetrator role,1.7073400306389623,3,0.6353031736099457,4.8061134268030825,1351,0.7785578107965021
+Credit withheld (work),Doesn't give me credit for my work,Tepper,Perpetrator gender,1.8612378567253347,2,0.39430958544537004,12.647877522616557,1351,0.5745392954051576
+Credit withheld (work),Doesn't give me credit for my work,Tepper,Perpetrator ethnicity,2.8020049300275933,5,0.7304784315641101,13.437849944008962,1350,0.8152661066563729
+Credit withheld (work),Doesn't give me credit for my work,Tepper,Perpetrator age band,5.584594772879783,4,0.23239299872458807,10.445212280074667,1350,0.42100180928367403
+Credit withheld (work),Doesn't give me credit for my work,Tepper,Country stratum,12.91111959564637,2,0.001571759167852605,10.45645125698087,1092,0.01214474181355921
+Privacy invasion,Invades my privacy,Tepper,Perpetrator role,0.6596360088657263,3,0.8826543368040617,4.698380736638979,1340,0.9043589516435059
+Privacy invasion,Invades my privacy,Tepper,Perpetrator gender,6.849120595022498,2,0.0325635961359336,10.526315789473689,1339,0.10657337709016416
+Privacy invasion,Invades my privacy,Tepper,Perpetrator ethnicity,18.397119780382525,5,0.0024877525301334807,26.75438596491228,1338,0.015548453313334255
+Privacy invasion,Invades my privacy,Tepper,Perpetrator age band,6.127155322427169,4,0.18985135060172628,12.499999999999995,1339,0.3711847511736812
+Privacy invasion,Invades my privacy,Tepper,Country stratum,4.0030148995960335,2,0.13513142578227622,7.305736532655333,1087,0.3071168767779005
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper,Perpetrator role,10.77903344465367,3,0.012982746964895575,14.440064855194013,1353,0.05071385533162334
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper,Perpetrator gender,0.46946043050236436,2,0.7907841623597923,2.0703933747412084,1353,0.8670878973243337
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper,Perpetrator ethnicity,6.215122616166811,5,0.28584582114846163,12.101556708673089,1352,0.4691703506490286
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper,Perpetrator age band,20.39883664953903,4,0.0004165281618714175,20.5581652390163,1352,0.0041438991852028135
+Credit withheld (effort),Doesn't give me credit for jobs requiring a lot of effort,Tepper,Country stratum,1.136055890957098,2,0.5666417860850853,2.8952248689569915,1093,0.7302084872230481
+Broken promises,Breaks promises he/she makes,Tepper,Perpetrator role,23.03227958855952,3,3.9762196669940055e-05,15.085779486273932,1347,0.0007100392262489295
+Broken promises,Breaks promises he/she makes,Tepper,Perpetrator gender,2.5912044221031385,2,0.27373296966622224,11.250000000000004,1347,0.46026012406437256
+Broken promises,Breaks promises he/she makes,Tepper,Perpetrator ethnicity,6.321770804757514,5,0.27615607443862356,18.313641245972068,1346,0.46026012406437256
+Broken promises,Breaks promises he/she makes,Tepper,Perpetrator age band,9.111875850588175,4,0.05836314465632499,16.008658008658006,1347,0.15222239698308287
+Broken promises,Breaks promises he/she makes,Tepper,Country stratum,1.2611723204903291,2,0.5322797083433382,4.86669218012501,1089,0.704328933288506
+Deception,Lies to me,Tepper,Perpetrator role,5.1954379059677525,3,0.15803298964660337,10.520939734422885,1356,0.33197647154519194
+Deception,Lies to me,Tepper,Perpetrator gender,3.372304128453242,2,0.18523091107838707,10.489690721649481,1356,0.3711847511736812
+Deception,Lies to me,Tepper,Perpetrator ethnicity,5.722187249098456,5,0.33419654326627624,21.664050235478804,1355,0.5212730109121545
+Deception,Lies to me,Tepper,Perpetrator age band,6.5938077941884385,4,0.15897486712249642,12.83930164394036,1356,0.33197647154519194
+Deception,Lies to me,Tepper,Country stratum,0.8235232932652525,2,0.6624821620891995,2.692708465702587,1094,0.7962525986649033
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual,Perpetrator role,15.2022959405961,3,0.0016516848866440525,17.53406447324693,1336,0.01214474181355921
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual,Perpetrator gender,3.701942945998817,2,0.15708448882508685,16.701080432172873,1336,0.33197647154519194
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual,Perpetrator ethnicity,7.979908831738926,5,0.15734637275996557,10.652870883124448,1336,0.33197647154519194
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual,Perpetrator age band,15.527250954257756,4,0.003723780770921666,22.389055722389063,1335,0.021157845289327647
+Unfair recommendation,Gave me a bad/unfair recommendation,Contextual,Country stratum,1.7724322490049522,2,0.4122125665303559,4.506604506604505,1079,0.5922594346700516
+Visa threat,Cancelled or threatened to cancel my visa,Contextual,Perpetrator role,8.200126500543591,3,0.042051787980825206,7.3338559358940865,1326,0.1251541308953131
+Visa threat,Cancelled or threatened to cancel my visa,Contextual,Perpetrator gender,2.1055341344878884,2,0.34897078627074674,3.958333333333333,1325,0.5319676619980895
+Visa threat,Cancelled or threatened to cancel my visa,Contextual,Perpetrator ethnicity,28.776146150373606,5,2.5653887971587634e-05,21.62162162162162,1325,0.0005344559994080757
+Visa threat,Cancelled or threatened to cancel my visa,Contextual,Perpetrator age band,3.880301300405067,4,0.4224476147627948,7.035921794817422,1325,0.5977971665706465
+Visa threat,Cancelled or threatened to cancel my visa,Contextual,Country stratum,11.732886681667594,2,0.0028329312079460214,9.122080610726531,1079,0.016862685761583462
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual,Perpetrator role,76.151375185887,3,2.0526393590068858e-16,30.541871921182267,1331,2.565799198758607e-14
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual,Perpetrator gender,8.994264135117344,2,0.01114090211946194,20.29807692307692,1331,0.04783894419705037
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual,Perpetrator ethnicity,25.6991023197457,5,0.00010206061072523656,32.851063829787236,1330,0.0014175084822949523
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual,Perpetrator age band,9.484585590255335,4,0.050064944674724485,19.93243243243243,1331,0.14222995646228548
+Prolonged lab stay,Unnecessarily lengthened my stay in his/her lab,Contextual,Country stratum,6.745639595600291,2,0.034292802111793926,12.176274018379285,1078,0.10716500659935602
+Funding threat,Took away my funding or threatened to take away my funding,Contextual,Perpetrator role,38.81806947734921,3,1.8967272507510065e-08,22.50840856788812,1331,5.927272658596895e-07
+Funding threat,Took away my funding or threatened to take away my funding,Contextual,Perpetrator gender,2.7266484294441278,2,0.2558089979527527,16.823899371069185,1331,0.45036795414217023
+Funding threat,Took away my funding or threatened to take away my funding,Contextual,Perpetrator ethnicity,4.098734876727671,5,0.5352899892992645,14.93993993993994,1330,0.704328933288506
+Funding threat,Took away my funding or threatened to take away my funding,Contextual,Perpetrator age band,19.86725098105812,4,0.0005304512267145903,27.22222222222222,1331,0.004736171667094557
+Funding threat,Took away my funding or threatened to take away my funding,Contextual,Country stratum,5.679050831654414,2,0.05845340044150382,11.90031152647975,1081,0.15222239698308287
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual,Perpetrator role,53.56129827686014,3,1.391778322533105e-11,21.820426487093147,1347,8.698614515831906e-10
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual,Perpetrator gender,0.2581776283311133,2,0.8788959036728385,4.778830963665093,1347,0.9043589516435059
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual,Perpetrator ethnicity,11.63173520569256,5,0.040197558861066435,17.2245720040282,1346,0.12255353311300742
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual,Perpetrator age band,12.882570741312199,4,0.011864058160868492,12.56367231976988,1347,0.04783894419705037
+Encouraged mistreatment,Encouraged others to mistreat me,Contextual,Country stratum,9.092015321333324,2,0.01060947657587797,9.453608159723698,1091,0.04736373471374094
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual,Perpetrator role,26.96541913797804,3,5.986455371569793e-06,17.603048794744105,1332,0.00014966138428924484
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual,Perpetrator gender,0.7614719783743924,2,0.6833582797812565,8.557884231536923,1332,0.7970862092326922
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual,Perpetrator ethnicity,3.057215180985676,5,0.6911651749360529,15.603603603603599,1332,0.7970862092326922
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual,Perpetrator age band,9.304983064448177,4,0.053912382033886465,15.06172839506173,1332,0.14650103813556106
+Unacknowledged data use,Used my data in papers/patents without acknowledging my contribution,Contextual,Country stratum,4.048935591563327,2,0.13206410956434167,9.43639291465378,1079,0.30570395732486494
+Authorship violation,Violated authorship contribution guidelines,Contextual,Perpetrator role,52.11647106111958,3,2.8286891842850598e-11,24.67506582118886,1332,1.1786204934521083e-09
+Authorship violation,Violated authorship contribution guidelines,Contextual,Perpetrator gender,0.7092516207674175,2,0.7014358641247692,6.170886075949367,1332,0.7970862092326922
+Authorship violation,Violated authorship contribution guidelines,Contextual,Perpetrator ethnicity,12.685384975331706,5,0.026512370134792795,29.097182288671647,1332,0.09692649233015947
+Authorship violation,Violated authorship contribution guidelines,Contextual,Perpetrator age band,9.359857361085439,4,0.05270789606879,17.246376811594207,1332,0.14641082241330555
+Authorship violation,Violated authorship contribution guidelines,Contextual,Country stratum,2.874915300763603,2,0.23753087822445967,7.422558716978061,1079,0.424162282543678
+Forced rights waiver,Forced me to sign away my rights,Contextual,Perpetrator role,7.990354340479042,3,0.04621147358049045,11.76390588875289,1313,0.13433567901305363
+Forced rights waiver,Forced me to sign away my rights,Contextual,Perpetrator gender,1.7063457861655529,2,0.42606093924063526,9.024390243902438,1313,0.5977971665706465
+Forced rights waiver,Forced me to sign away my rights,Contextual,Perpetrator ethnicity,9.369981901749306,5,0.09518610247638175,19.848484848484848,1312,0.23643170371619468
+Forced rights waiver,Forced me to sign away my rights,Contextual,Perpetrator age band,4.983361868489686,4,0.2890089359998016,7.202917202917202,1313,0.4691703506490286
+Forced rights waiver,Forced me to sign away my rights,Contextual,Country stratum,9.886498798085505,2,0.00713138795758445,11.181121818631084,1069,0.035656939787922254
+IP violation,Violated my intellectual property rights,Contextual,Perpetrator role,15.414917794555636,3,0.0014943079937023733,16.978592488142546,1331,0.01214474181355921
+IP violation,Violated my intellectual property rights,Contextual,Perpetrator gender,0.05223663585505668,2,0.9742198151198824,1.6025641025641024,1331,0.9742198151198824
+IP violation,Violated my intellectual property rights,Contextual,Perpetrator ethnicity,18.622151561703426,5,0.0022597340861819494,30.978723404255316,1331,0.01486667161961809
+IP violation,Violated my intellectual property rights,Contextual,Perpetrator age band,10.467265867526137,4,0.03325089365213122,15.233415233415231,1331,0.10657337709016416
+IP violation,Violated my intellectual property rights,Contextual,Country stratum,15.883180508551153,2,0.0003556404696000837,16.22150997150997,1081,0.004041368972728224
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual,Perpetrator role,11.030915179201607,3,0.011559874700418044,13.708202716823404,1337,0.04783894419705037
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual,Perpetrator gender,0.25771005401822233,2,0.8791014022674999,3.596153846153849,1337,0.9043589516435059
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual,Perpetrator ethnicity,5.371642761859329,5,0.37222604355361727,17.521367521367527,1337,0.5539078029071686
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual,Perpetrator age band,23.005754911281183,4,0.0001262913976508248,30.507219548315433,1337,0.0015786424706353101
+Position threat,Cancelled or threatened to cancel my current appointment/position,Contextual,Country stratum,4.677167993091157,2,0.09646413511620743,10.920602461756262,1083,0.23643170371619468

@@ -1,0 +1,20 @@
+Behaviour,Submitted_profile,Submitted_pct,Submitted_N
+Displaced anger,Female,71.0,499
+Displaced anger,Female × PI,74.3,288
+Displaced anger,Female × PI × USA,77.2,135
+Credit withheld (effort),Male,76.0,891
+Credit withheld (effort),White × Male,76.8,644
+Credit withheld (effort),White × Male × USA,79.3,222
+Credit withheld (effort),White × Male × USA × PI,79.7,153
+Broken promises,PI,73.5,1097
+Broken promises,White × Female,74.8,353
+Broken promises,Age 46–55 × Female × PI,76.4,104
+Funding threat,Age 56–65,55.3,339
+Funding threat,Age 56–65 × PI,62.7,188
+Funding threat,Age 56–65 × Male × PI,65.6,124
+Authorship violation,PI,61.4,1097
+Authorship violation,Female × PI,63.1,288
+Authorship violation,Age 46–55 × Female × PI,68.0,104
+Forced rights waiver,Female,52.5,499
+Forced rights waiver,Age 46–55 × Female,66.2,166
+Forced rights waiver,Age 46–55 × White × Female,76.1,117

@@ -1,0 +1,9 @@
+# Package versions used for the run reported in the manuscript (seed 20261004)
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+openpyxl==3.1.5
+# only for make_figures.py
+matplotlib==3.11.2
